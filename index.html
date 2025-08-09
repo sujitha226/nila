@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NILA - Premium Hollow Blocks Manufacturing</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-cube"></i>
+                    <span>NILA</span>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#products" class="nav-link">Products</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Premium Quality Hollow Blocks</h1>
+                <p class="hero-subtitle">Manufacturing excellence in concrete hollow blocks for over 11 years. Trusted by contractors, builders, and homeowners across the region.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('products')">View Products</button>
+                    <button class="btn btn-secondary" onclick="openQuoteModal()">Get Quote</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.pexels.com/photos/585419/pexels-photo-585419.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Hollow Blocks">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About NILA Industries</h2>
+                <p>Leading manufacturer of high-quality hollow concrete blocks</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>Established in 2008, NILA Industry has been at the forefront of hollow block manufacturing, serving the construction industry with premium quality products. Our commitment to excellence and innovation has made us the preferred choice for contractors and builders.</p>
+                    
+                    <h3>Our Mission</h3>
+                    <p>To provide superior quality hollow blocks that meet international standards while offering competitive pricing and exceptional customer service.</p>
+
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h4>10+</h4>
+                            <span>Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <h4>500+</h4>
+                            <span>Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <h4>50,000+</h4>
+                            <span>Blocks Manufactured Monthly</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.pexels.com/photos/159306/construction-site-build-construction-work-159306.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Construction Site">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Products</h2>
+                <p>Comprehensive range of hollow blocks for all construction needs</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/1005058/pexels-photo-1005058.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Standard Hollow Blocks">
+                    <div class="product-info">
+                        <h3>Standard Hollow Blocks</h3>
+                        <p>4" x 8" x 16" - Perfect for residential construction</p>
+                        <ul class="product-specs">
+                            <li>Weight: 35-40 lbs</li>
+                            <li>Compressive Strength: 1900 PSI</li>
+                            <li>Fire Rating: 4 hours</li>
+                        </ul>
+                        <div class="product-price">Starting at $2.50/block</div>
+                        <button class="btn btn-outline" onclick="requestQuote('Standard Hollow Blocks')">Request Quote</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/1005058/pexels-photo-1005058.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Premium Hollow Blocks">
+                    <div class="product-info">
+                        <h3>Premium Hollow Blocks</h3>
+                        <p>6" x 8" x 16" - Enhanced strength for commercial use</p>
+                        <ul class="product-specs">
+                            <li>Weight: 50-55 lbs</li>
+                            <li>Compressive Strength: 2500 PSI</li>
+                            <li>Fire Rating: 6 hours</li>
+                        </ul>
+                        <div class="product-price">Starting at $3.75/block</div>
+                        <button class="btn btn-outline" onclick="requestQuote('Premium Hollow Blocks')">Request Quote</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/1005058/pexels-photo-1005058.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Decorative Hollow Blocks">
+                    <div class="product-info">
+                        <h3>Decorative Hollow Blocks</h3>
+                        <p>8" x 8" x 16" - Architectural and aesthetic applications</p>
+                        <ul class="product-specs">
+                            <li>Weight: 60-65 lbs</li>
+                            <li>Compressive Strength: 2000 PSI</li>
+                            <li>Various Patterns Available</li>
+                        </ul>
+                        <div class="product-price">Starting at $4.25/block</div>
+                        <button class="btn btn-outline" onclick="requestQuote('Decorative Hollow Blocks')">Request Quote</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.pexels.com/photos/1005058/pexels-photo-1005058.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Custom Size Blocks">
+                    <div class="product-info">
+                        <h3>Custom Size Blocks</h3>
+                        <p>Made to order - Special dimensions for unique projects</p>
+                        <ul class="product-specs">
+                            <li>Custom Dimensions</li>
+                            <li>Minimum Order: 500 blocks</li>
+                            <li>2-3 weeks lead time</li>
+                        </ul>
+                        <div class="product-price">Quote on request</div>
+                        <button class="btn btn-outline" onclick="requestQuote('Custom Size Blocks')">Request Quote</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Complete solutions for your construction needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Manufacturing</h3>
+                    <p>State-of-the-art production facility with quality control at every step. We manufacture hollow blocks to exact specifications using premium materials.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Delivery Service</h3>
+                    <p>Reliable delivery service within 50-mile radius. We ensure safe transportation and on-time delivery to your construction site.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Quality Assurance</h3>
+                    <p>Rigorous testing and quality control processes ensure every block meets industry standards and specifications.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Technical Support</h3>
+                    <p>Expert consultation on block selection, installation guidance, and ongoing technical support for your projects.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Bulk Orders</h3>
+                    <p>Special pricing and flexible payment terms for large volume orders. Perfect for contractors and commercial projects.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Rush Orders</h3>
+                    <p>Expedited production and delivery services available for urgent construction deadlines with minimal additional cost.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Project Gallery</h2>
+                <p>See our hollow blocks in action</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Residential Project">
+                    <div class="gallery-overlay">
+                        <h4>Residential Complex</h4>
+                        <p>50-unit housing project using standard hollow blocks</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/271667/pexels-photo-271667.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Commercial Building">
+                    <div class="gallery-overlay">
+                        <h4>Commercial Building</h4>
+                        <p>Office complex using premium hollow blocks</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/280232/pexels-photo-280232.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Warehouse Construction">
+                    <div class="gallery-overlay">
+                        <h4>Industrial Warehouse</h4>
+                        <p>Large-scale warehouse construction project</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1586298/pexels-photo-1586298.jpeg?auto=compress&cs=tinysrgb&w=400" alt="School Building">
+                    <div class="gallery-overlay">
+                        <h4>Educational Facility</h4>
+                        <p>School building using decorative hollow blocks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch for quotes and inquiries</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Address</h4>
+                            <p>123 Industrial Drive<br>Construction City, CC 12345</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+91 7418173044<br>+91 6383517405</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>niranjanofficial@gmail.com<br>nila@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Business Hours</h4>
+                            <p>Mon-Fri: 7:00 AM - 6:00 PM<br>Sat: 8:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" name="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="quote">Request Quote</option>
+                                <option value="delivery">Delivery Inquiry</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Modal -->
+    <div id="quoteModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request Quote</h2>
+                <span class="close" onclick="closeQuoteModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="quoteForm">
+                    <div class="form-group">
+                        <input type="text" id="quoteName" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="quoteEmail" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="quotePhone" name="phone" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="quoteProduct" name="product" required>
+                            <option value="">Select Product</option>
+                            <option value="Standard Hollow Blocks">Standard Hollow Blocks</option>
+                            <option value="Premium Hollow Blocks">Premium Hollow Blocks</option>
+                            <option value="Decorative Hollow Blocks">Decorative Hollow Blocks</option>
+                            <option value="Custom Size Blocks">Custom Size Blocks</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" id="quoteQuantity" name="quantity" placeholder="Quantity (blocks)" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="quoteMessage" name="message" rows="4" placeholder="Additional requirements or specifications"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Request Quote</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-cube"></i>
+                        <span>NILA Industry</span>
+                    </div>
+                    <p>Your trusted partner for premium quality hollow blocks. Building strong foundations for over 10 years.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#products">Standard Hollow Blocks</a></li>
+                        <li><a href="#products">Premium Hollow Blocks</a></li>
+                        <li><a href="#products">Decorative Blocks</a></li>
+                        <li><a href="#products">Custom Sizes</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Manufacturing</a></li>
+                        <li><a href="#services">Delivery</a></li>
+                        <li><a href="#services">Technical Support</a></li>
+                        <li><a href="#services">Bulk Orders</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Industrial Drive, Construction City</li>
+                        <li><i class="fas fa-phone"></i> +91 7418173044</li>
+                        <li><i class="fas fa-envelope"></i> nila@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NILA Industries. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
